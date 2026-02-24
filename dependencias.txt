@@ -1,0 +1,19 @@
+npm i -g typescript : baixar globalmente na maquina o typescript
+
+npm init --y : package json
+
+npm i -d typescript : ira baixar o typescript como dependencia de dev 
+
+npm i -d ts-node-dev :
+
+npx tsc --init : inicializa o type no projeto gera o tsconfig
+
+npm init fastify : iniciar fastify para o back 
+
+npm i fastify : instalar fastify 
+
+npm install --save @types/mysql: para instalar o banco mysql 
+
+npm install sequelize sqlite3 : sequelize para ORM 
+
+npm run dev : para iniciar como desenvolvedor 
